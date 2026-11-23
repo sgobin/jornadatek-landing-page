@@ -6,5 +6,6 @@ arquivos/
 .env
 .env.*
 .wrangler/
+_site/
 supabase/.temp/
 *.log

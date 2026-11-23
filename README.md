@@ -4,11 +4,11 @@ Landing page estática de alta performance do programa itinerante **JornadaTEK (
 
 ## Links de Produção
 
-- **Landing Page (GitHub Pages):** https://sgobin.github.io/jornadatek-landing-page/
+- **Landing Page (Cloudflare):** https://jornadatek.aoladodequemproduz.com.br
 
-## Arquitetura (Custo US\$ 0/mês)
+## Arquitetura (Custo R$ 0/mês)
 
-- **Front-end estático:** HTML5, CSS3 consolidado e JavaScript vanilla (`index.html`, `styles.css`, `app.js`, `config.js`), publicado automaticamente via GitHub Actions no **GitHub Pages**.
+- **Front-end estático:** HTML5, CSS3 consolidado e JavaScript vanilla (`index.html`, `styles.css`, `app.js`, `config.js`), publicado em **Cloudflare Workers Static Assets** via `wrangler.jsonc` (requisições e banda ilimitadas no plano gratuito).
 - **Assets otimizados:**
   - Imagens em WebP redimensionadas sob medida e sem metadados (`assets/img/`).
   - 17 ícones extraídos de base64 inline para máscaras WebP em cache (`assets/icons/`).
@@ -32,15 +32,12 @@ Landing page estática de alta performance do programa itinerante **JornadaTEK (
 6. Autorize o acesso à planilha e copie a **URL do app da Web** (termina em `/exec`).
 7. Cole essa URL em `config.js` no campo `leadEndpoint` e faça commit/push na branch `main`.
 
-## Como Apontar o Domínio `jornadatek.krebs.com.br`
+## Como Publicar Atualizações (1 comando)
 
-1. No painel de DNS do domínio `krebs.com.br`, crie o registro:
-   - **Tipo:** `CNAME`
-   - **Nome/Host:** `jornadatek`
-   - **Valor/Destino:** `sgobin.github.io`
-2. Crie um arquivo `CNAME` na raiz deste repositório contendo apenas:
-   ```text
-   jornadatek.krebs.com.br
-   ```
-3. Faça commit e push na branch `main` (o GitHub Actions fará deploy automático).
-4. Em **Settings → Pages** no repositório GitHub, marque **Enforce HTTPS**.
+Com o Wrangler autenticado na conta Cloudflare (`npx wrangler whoami`), basta rodar na raiz do projeto:
+
+```bash
+npx wrangler deploy
+```
+
+O arquivo [wrangler.jsonc](wrangler.jsonc) monta automaticamente a pasta limpa `_site/` (sem `arquivos/`, `docs/` ou `README.md`), envia apenas os arquivos alterados e mantém o domínio customizado `jornadatek.aoladodequemproduz.com.br` configurado com HTTPS.

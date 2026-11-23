@@ -1,0 +1,18 @@
+{
+  "name": "jornadatek",
+  "compatibility_date": "2026-11-23",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "jornadatek.aoladodequemproduz.com.br",
+      "custom_domain": true
+    }
+  ],
+  "build": {
+    "command": "rm -rf _site && mkdir -p _site && cp index.html styles.css app.js config.js robots.txt _site/ && cp -r assets _site/"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}
