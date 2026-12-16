@@ -10,7 +10,7 @@
     }
   ],
   "build": {
-    "command": "DIR=.; [ -d sites/krebs-links ] && DIR=sites/krebs-links; rm -rf \"$DIR/_site\" && mkdir -p \"$DIR/_site/assets/fonts\" && cp \"$DIR/index.html\" \"$DIR/robots.txt\" \"$DIR/_site/\" && cp \"$DIR/assets/fundo.jpg\" \"$DIR/assets/jornadatek.png\" \"$DIR/assets/favicon.png\" \"$DIR/_site/assets/\" && cp \"$DIR/assets/fonts/\"*.woff2 \"$DIR/_site/assets/fonts/\""
+    "command": "DIR=.; [ -d sites/krebs-links ] && DIR=sites/krebs-links; rm -rf \"$DIR/_site\" && mkdir -p \"$DIR/_site/assets/fonts\" && cp \"$DIR/index.html\" \"$DIR/robots.txt\" \"$DIR/_site/\" && cp \"$DIR/assets/fundo.jpg\" \"$DIR/assets/jornadatek.png\" \"$DIR/assets/favicon.png\" \"$DIR/assets/favicon.svg\" \"$DIR/_site/assets/\" && cp \"$DIR/assets/fonts/\"*.woff2 \"$DIR/_site/assets/fonts/\""
   },
   "assets": {
     "directory": "./_site"
