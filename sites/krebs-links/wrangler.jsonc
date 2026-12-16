@@ -1,0 +1,18 @@
+{
+  "name": "krebs-irrigacao",
+  "compatibility_date": "2026-12-16",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "krebs-irrigacao.aoladodequemproduz.com.br",
+      "custom_domain": true
+    }
+  ],
+  "build": {
+    "command": "DIR=.; [ -d sites/krebs-links ] && DIR=sites/krebs-links; rm -rf \"$DIR/_site\" && mkdir -p \"$DIR/_site/assets/fonts\" && cp \"$DIR/index.html\" \"$DIR/robots.txt\" \"$DIR/_site/\" && cp \"$DIR/assets/fundo.jpg\" \"$DIR/assets/jornadatek.png\" \"$DIR/assets/favicon.png\" \"$DIR/_site/assets/\" && cp \"$DIR/assets/fonts/\"*.woff2 \"$DIR/_site/assets/fonts/\""
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}

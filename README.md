@@ -7,6 +7,7 @@ Repositório central das landing pages estáticas de alta performance da **KREBS
 | Projeto | Produção | Pasta |
 |---|---|---|
 | **JornadaTEK** (Caminhão Escola) | https://jornadatek.aoladodequemproduz.com.br | [sites/jornadatek/](sites/jornadatek/) |
+| **KREBS Links** (Bio do Instagram) | https://krebs-irrigacao.aoladodequemproduz.com.br | [sites/krebs-links/](sites/krebs-links/) |
 
 ## Estrutura do Repositório
 

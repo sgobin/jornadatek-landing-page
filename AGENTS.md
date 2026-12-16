@@ -20,6 +20,7 @@ Repositório central para as landing pages institucionais e de campanhas publica
 | Slug | URL de Produção | Worker Cloudflare | Pasta |
 |---|---|---|---|
 | `jornadatek` | `https://jornadatek.aoladodequemproduz.com.br` | `jornadatek` | `sites/jornadatek/` |
+| `krebs-irrigacao` | `https://krebs-irrigacao.aoladodequemproduz.com.br` | `krebs-irrigacao` | `sites/krebs-links/` |
 
 ## Como Publicar uma Landing Page
 1. Certifique-se de que o Wrangler está autenticado (`npx wrangler whoami`).

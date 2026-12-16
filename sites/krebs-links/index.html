@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KREBS | Links Oficiais</title>
+<meta name="description" content="KREBS — 60 anos ao lado de quem produz. Acesse o site oficial, LinkedIn, WhatsApp, JornadaTEK e nossas redes sociais.">
+<meta name="theme-color" content="#e30613">
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="KREBS">
+<meta property="og:title" content="KREBS | 60 anos ao lado de quem produz">
+<meta property="og:description" content="Acesse o site oficial da KREBS, fale pelo WhatsApp, conheça o JornadaTEK e acompanhe nossas redes sociais.">
+<meta property="og:url" content="https://krebs-irrigacao.aoladodequemproduz.com.br">
+<meta property="og:image" content="https://krebs-irrigacao.aoladodequemproduz.com.br/assets/fundo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KREBS | 60 anos ao lado de quem produz">
+<meta name="twitter:description" content="Acesse o site oficial da KREBS, fale pelo WhatsApp, conheça o JornadaTEK e acompanhe nossas redes sociais.">
+<meta name="twitter:image" content="https://krebs-irrigacao.aoladodequemproduz.com.br/assets/fundo.jpg">
+
+<link rel="preload" href="assets/fonts/gotham-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/gotham-book.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* =========================================================
+   CONFIGURAÇÃO — edite só esta parte
+   ========================================================= */
+const CONFIG = {
+  // 1 = botões brancos + faixas vermelha/verde nos cantos
+  // 2 = botões vermelhos
+  // 3 = botões brancos, sem faixas
+  modelo: 1,
+
+  usuario: "@krebsind",
+  bio: "60 anos ao lado de quem produz",
+
+  cores: { vermelho: "#e30613", verde: "#00704a", verdeTexto: "#0b5a37" },
+
+  links: [
+    { icone: "site",     texto: "Site",             url: "https://krebs.com.br" },
+    { icone: "linkedin", texto: "LinkedIn",         url: "https://www.linkedin.com/company/krebsfer-industrial" },
+    { icone: "whatsapp", texto: "Entre em contato", url: "https://wa.me/551931194040" },
+  ],
+
+  banner: { url: "https://jornadatek.aoladodequemproduz.com.br", mostrar: true },
+
+  sociais: [
+    { rede: "instagram", label: "Instagram da KREBS", url: "https://www.instagram.com/krebsind/" },
+    { rede: "linkedin",  label: "LinkedIn da KREBS",  url: "https://www.linkedin.com/company/krebsfer-industrial" },
+    { rede: "youtube",   label: "YouTube da KREBS",   url: "https://www.youtube.com/@krebsind" },
+  ],
+};
+</script>
+<style>
+  @font-face { font-family: "Gotham"; src: url("assets/fonts/gotham-book.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Gotham"; src: url("assets/fonts/gotham-medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Gotham"; src: url("assets/fonts/gotham-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Gotham", Arial, sans-serif; background: #fff; display: flex; justify-content: center; font-synthesis: none; }
+  .pagina {
+    position: relative; width: 100%; max-width: 540px; min-height: 100vh; overflow: hidden;
+    background: #fff url("assets/fundo.jpg") top center / 100% auto no-repeat;
+    padding: 41px 51px 60px; text-align: center; color: var(--verdeTexto);
+  }
+  .pagina > * { position: relative; z-index: 1; }
+  .faixa-vermelha, .faixa-verde { position: absolute; z-index: 0; display: none; pointer-events: none; }
+  .faixa-vermelha { top: 0; left: 0; width: 42%; }
+  .faixa-verde { bottom: 0; right: 0; width: 50%; }
+  .m1 .faixa-vermelha, .m1 .faixa-verde { display: block; }
+
+  .logo {
+    width: 120px; height: 120px; border-radius: 50%; background: var(--vermelho);
+    margin: 0 auto 14px; display: flex; align-items: center; justify-content: center;
+  }
+  .logo svg { width: 62px; fill: #fff; margin-left: 4px; }
+  h1 { font-size: 29px; font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
+  .bio { font-size: 18px; font-weight: 400; margin-top: 6px; }
+
+  .links { margin-top: 170px; display: flex; flex-direction: column; gap: 14px; }
+  .botao {
+    display: flex; align-items: center; height: 70px; padding: 0 18px;
+    background: #fff; color: var(--verdeTexto); border-radius: 18px; text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,.06); transition: transform .15s, box-shadow .15s;
+  }
+  .botao:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.12); }
+  .botao .ic { width: 42px; display: flex; justify-content: center; }
+  .botao .ic svg { width: 40px; height: 40px; }
+  .botao .sep { width: 2px; height: 36px; background: currentColor; margin: 0 26px; }
+  .botao .txt { flex: 1; text-align: left; font-size: 24px; font-weight: 700; letter-spacing: -0.03em; }
+  .botao .seta { width: 18px; height: 30px; }
+  .m2 .botao { background: var(--vermelho); color: #fff; }
+
+  .banner { display: block; margin-top: 14px; }
+  .banner img { width: calc(100% + 20px); height: auto; margin-right: -20px; display: block; transition: transform .15s; }
+  .banner:hover img { transform: translateY(-2px); }
+
+  .sociais { margin-top: 56px; display: flex; justify-content: center; align-items: center; gap: 22px; }
+  .sociais a { color: var(--verdeTexto); display: flex; transition: transform .15s; }
+  .sociais a:hover { transform: scale(1.12); }
+  .sociais svg { height: 28px; }
+  .sociais .sep { width: 2px; height: 26px; background: var(--verdeTexto); }
+
+  a:focus-visible { outline: 3px solid var(--vermelho); outline-offset: 4px; border-radius: 10px; }
+
+  @media (max-width: 480px) {
+    .pagina { padding: 34px 24px 56px; }
+    .links { margin-top: 42vw; }
+    .botao { height: 60px; }
+    .botao .txt { font-size: 20px; }
+    .botao .sep { margin: 0 18px; }
+  }
+</style>
+</head>
+<body>
+<main class="pagina" id="pagina">
+  <svg class="faixa-vermelha" viewBox="0 0 450 150" aria-hidden="true"><path d="M0 0H452c-10 22-28 38-58 46L0 150Z" fill="#e30613"/></svg>
+  <svg class="faixa-verde" viewBox="0 0 540 120" aria-hidden="true"><path d="M0 120L460 6c30-8 50-4 70 14L540 30V120Z" fill="#00704a"/></svg>
+
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="190 186 232 200"><polygon points="258.88 264.74 334.86 188.38 410.96 188.38 335.06 264.74 258.88 264.74"/><polygon points="267.71 270.06 360.88 270.06 419.92 384.75 326.79 384.77 267.71 270.06"/><rect x="191.56" y="270.05" width="76.12" height="76.5"/><circle cx="229.64" cy="231.8" r="38.07"/></svg>
+  </div>
+  <h1 id="usuario"></h1>
+  <p class="bio" id="bio"></p>
+
+  <nav class="links" id="links" aria-label="Links principais"></nav>
+  <a class="banner" id="banner" target="_blank" rel="noopener noreferrer"><img src="assets/jornadatek.png" width="920" height="262" alt="JornadaTEK — Solicite já para sua equipe! Saiba mais"></a>
+  <nav class="sociais" id="sociais" aria-label="Redes sociais"></nav>
+</main>
+<script>
+const IC = {
+  site: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="7" width="30" height="21" rx="1"/><path d="M1 32h38" stroke-width="3.5" stroke-linecap="round"/></svg>',
+  linkedin: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="4" fill="currentColor"/><g fill="var(--fundoIc)"><rect x="7" y="15" width="6" height="18"/><circle cx="10" cy="9.5" r="3.5"/><path d="M17 15h6v2.6c1-1.8 3-3.1 6-3.1 4.4 0 6 2.8 6 7.4V33h-6v-9.6c0-2.2-.6-3.8-2.8-3.8-2.3 0-3.2 1.7-3.2 3.8V33h-6Z"/></g></svg>',
+  whatsapp: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 36l2.4-8A17 17 0 1 1 13 33.6Z"/><path d="M14 13c-1.5 1.5-1.5 4 .5 7.5s5 6 8 6.5c2.2.4 3.6-.4 4.5-2l-3.5-2.2-2 1.6c-2-1-3.6-2.6-4.6-4.6l1.6-2L16.6 12Z" fill="currentColor" stroke="none"/></svg>',
+};
+const SOC = {
+  instagram: '<svg viewBox="0 0 28 28" width="28" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="7"/><circle cx="14" cy="14" r="5.5"/><circle cx="21" cy="7" r="1" fill="currentColor"/></svg>',
+  linkedin: '<svg viewBox="0 0 30 28" width="30" fill="currentColor" aria-hidden="true"><rect x="1" y="9" width="6" height="19"/><circle cx="4" cy="3.5" r="3.5"/><path d="M11 9h6v2.6c1-1.8 3-3.1 6-3.1 4.4 0 6 2.8 6 7.4V28h-6v-10.6c0-2.2-.6-3.8-2.8-3.8-2.3 0-3.2 1.7-3.2 3.8V28h-6Z"/></svg>',
+  youtube: '<svg viewBox="0 0 40 28" width="40" aria-hidden="true"><rect width="40" height="28" rx="8" fill="currentColor"/><path d="M16 8l10 6-10 6Z" fill="#fff"/></svg>',
+};
+const SETA = '<svg class="seta" viewBox="0 0 18 30" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M2 2l13 13L2 28"/></svg>';
+
+const c = CONFIG, $ = id => document.getElementById(id), r = document.documentElement.style;
+r.setProperty('--vermelho', c.cores.vermelho);
+r.setProperty('--verde', c.cores.verde);
+r.setProperty('--verdeTexto', c.cores.verdeTexto);
+$('pagina').classList.add('m' + c.modelo);
+// no modelo vermelho o "in" fica vermelho dentro do quadrado branco
+r.setProperty('--fundoIc', c.modelo === 2 ? c.cores.vermelho : '#fff');
+$('usuario').textContent = c.usuario;
+$('bio').textContent = c.bio;
+c.links.forEach(l => {
+  const a = document.createElement('a');
+  a.className = 'botao'; a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+  a.innerHTML = `<span class="ic">${IC[l.icone] || ''}</span><span class="sep" aria-hidden="true"></span><span class="txt"></span>${SETA}`;
+  a.querySelector('.txt').textContent = l.texto;
+  $('links').appendChild(a);
+});
+if (c.banner.mostrar) $('banner').href = c.banner.url; else $('banner').remove();
+c.sociais.forEach((s, i) => {
+  if (i) $('sociais').insertAdjacentHTML('beforeend', '<span class="sep" aria-hidden="true"></span>');
+  const a = document.createElement('a');
+  a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.ariaLabel = s.label || s.rede;
+  a.innerHTML = SOC[s.rede] || '';
+  $('sociais').appendChild(a);
+});
+</script>
+</body>
+</html>
