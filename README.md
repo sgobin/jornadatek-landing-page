@@ -1,27 +1,39 @@
-# JornadaTEK | KREBS — Landing Page
+# Landing Pages — KREBS (`*.aoladodequemproduz.com.br`)
 
-Landing page estática de alta performance do programa itinerante **JornadaTEK (Caminhão Escola da KREBS)** com captura de leads gratuita via **Google Sheets**.
+Repositório central das landing pages estáticas de alta performance da **KREBS**, hospedadas com custo **R$ 0/mês** em **Cloudflare Workers Static Assets** e captura de leads via **Google Sheets + Apps Script**.
 
-## Links de Produção
+## Landing Pages Ativas
 
-- **Landing Page (Cloudflare):** https://jornadatek.aoladodequemproduz.com.br
+| Projeto | Produção | Pasta |
+|---|---|---|
+| **JornadaTEK** (Caminhão Escola) | https://jornadatek.aoladodequemproduz.com.br | [sites/jornadatek/](sites/jornadatek/) |
 
-## Arquitetura (Custo R$ 0/mês)
+## Estrutura do Repositório
 
-- **Front-end estático:** HTML5, CSS3 consolidado e JavaScript vanilla (`index.html`, `styles.css`, `app.js`, `config.js`), publicado em **Cloudflare Workers Static Assets** via `wrangler.jsonc` (requisições e banda ilimitadas no plano gratuito).
-- **Assets otimizados:**
-  - Imagens em WebP redimensionadas sob medida e sem metadados (`assets/img/`).
-  - 17 ícones extraídos de base64 inline para máscaras WebP em cache (`assets/icons/`).
-  - Fontes Gotham convertidas para WOFF2 (`assets/fonts/`).
-  - Vídeo institucional comprimido (`assets/video/jornada-dia-zero-web.mp4`, ~19,2 MB, redução de 93% sobre o original de 295 MB) com `preload="none"` e `poster` WebP.
-- **Captura de Leads (Google Sheets + Apps Script):**
-  - Código pronto em [docs/google-apps-script.gs](docs/google-apps-script.gs).
-  - Grava automaticamente: `Data / Hora`, `Nome completo`, `Nome da fazenda`, `Cidade | Estado`, `Telefone (WhatsApp)`, link direto `Abrir WhatsApp`, `Status` e parâmetros `UTM`.
-  - Planilha privada no Google Drive (LGPD) e proteção anti-spam via honeypot.
+```text
+/
+├── AGENTS.md                        # Memória do projeto (Cloudflare, regras e catálogo de LPs)
+├── .agents/skills/krebs-marca/      # Skill oficial com BrandBook Krebs 2024 e logos oficiais
+├── shared/                          # Base web compartilhada (fontes Gotham, logos SVG, tokens CSS)
+├── docs/                            # Templates reutilizáveis (ex.: google-apps-script.gs)
+├── sites/
+│   └── jornadatek/                  # LP JornadaTEK (wrangler.jsonc + arquivos estáticos)
+└── arquivos/                        # Brutos locais (fora do Git e fora de qualquer deploy)
+```
 
-## Como Configurar o Google Sheets (2 minutos)
+## Como Publicar Atualizações (1 comando)
 
-1. Crie uma planilha no Google Sheets (ex.: `Leads JornadaTEK - KREBS`).
+Com o Wrangler autenticado na conta Cloudflare (`npx wrangler whoami`), rode na raiz do projeto indicando a LP desejada:
+
+```bash
+npx wrangler deploy -c sites/jornadatek/wrangler.jsonc
+```
+
+Cada LP possui seu próprio `wrangler.jsonc`, monta sua pasta limpa `_site/` e faz deploy isolado para `<slug>.aoladodequemproduz.com.br` com HTTPS automático, sem interferir nas demais páginas.
+
+## Como Configurar Captura de Leads (Google Sheets)
+
+1. Crie uma planilha no Google Sheets (ex.: `Leads <Campanha> - KREBS`).
 2. Clique em **Extensões → Apps Script**.
 3. Apague o código inicial e cole todo o conteúdo de [docs/google-apps-script.gs](docs/google-apps-script.gs).
 4. *(Opcional)* Preencha `NOTIFY_EMAIL` no topo do script para receber notificação por e-mail a cada novo lead.
@@ -29,15 +41,4 @@ Landing page estática de alta performance do programa itinerante **JornadaTEK (
    - **Tipo:** `App da Web`
    - **Executar como:** `Eu`
    - **Quem pode acessar:** `Qualquer pessoa`
-6. Autorize o acesso à planilha e copie a **URL do app da Web** (termina em `/exec`).
-7. Cole essa URL em `config.js` no campo `leadEndpoint` e faça commit/push na branch `main`.
-
-## Como Publicar Atualizações (1 comando)
-
-Com o Wrangler autenticado na conta Cloudflare (`npx wrangler whoami`), basta rodar na raiz do projeto:
-
-```bash
-npx wrangler deploy
-```
-
-O arquivo [wrangler.jsonc](wrangler.jsonc) monta automaticamente a pasta limpa `_site/` (sem `arquivos/`, `docs/` ou `README.md`), envia apenas os arquivos alterados e mantém o domínio customizado `jornadatek.aoladodequemproduz.com.br` configurado com HTTPS.
+6. Autorize o acesso à planilha, copie a **URL do app da Web** (termina em `/exec`) e cole no campo `leadEndpoint` do `config.js` da respectiva LP.

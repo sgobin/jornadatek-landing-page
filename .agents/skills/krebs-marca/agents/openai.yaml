@@ -1,0 +1,4 @@
+interface:
+  display_name: "Krebs | Direção de criação"
+  short_description: "Identidade Krebs para textos e materiais de marca"
+  default_prompt: "Use $krebs-marca para criar este material seguindo a identidade verbal e visual da Krebs."

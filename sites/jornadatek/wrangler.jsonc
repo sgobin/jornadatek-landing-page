@@ -10,7 +10,7 @@
     }
   ],
   "build": {
-    "command": "rm -rf _site && mkdir -p _site && cp index.html styles.css app.js config.js robots.txt _site/ && cp -r assets _site/"
+    "command": "DIR=.; [ -d sites/jornadatek ] && DIR=sites/jornadatek; rm -rf \"$DIR/_site\" && mkdir -p \"$DIR/_site\" && cp \"$DIR/index.html\" \"$DIR/styles.css\" \"$DIR/app.js\" \"$DIR/config.js\" \"$DIR/robots.txt\" \"$DIR/_site/\" && cp -r \"$DIR/assets\" \"$DIR/_site/\""
   },
   "assets": {
     "directory": "./_site"

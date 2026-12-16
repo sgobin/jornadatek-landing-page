@@ -1,0 +1,39 @@
+/* Identidade Visual Oficial Krebs — BrandBook Revendas 2024
+ * Referência completa: .agents/skills/krebs-marca/references/marca.md
+ */
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham-book.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Paleta oficial Krebs */
+  --krebs-red: #E30613;
+  --krebs-black: #1D1D1B;
+  --krebs-white: #FFFFFF;
+
+  /* Tipografia */
+  --krebs-font-brand: "Gotham", Arial, sans-serif;
+  --krebs-font-tabular: Arial, sans-serif;
+  --krebs-tracking-display: -0.04em;
+}

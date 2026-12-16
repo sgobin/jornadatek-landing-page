@@ -1,8 +1,11 @@
-name: Deploy Landing Page to GitHub Pages
+name: Deploy JornadaTEK to GitHub Pages
 
 on:
   push:
     branches: ["main"]
+    paths:
+      - "sites/jornadatek/**"
+      - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:
@@ -22,6 +25,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Prepare public site directory
+        working-directory: sites/jornadatek
         run: |
           mkdir -p _site
           cp index.html styles.css app.js config.js robots.txt _site/
@@ -34,7 +38,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "_site"
+          path: "sites/jornadatek/_site"
 
   deploy:
     environment:

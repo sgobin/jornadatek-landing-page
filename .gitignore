@@ -1,4 +1,4 @@
-# Backup local original (arquivos brutos de ~330 MB — não versionar)
+# Backup local original (arquivos brutos — não versionar)
 arquivos/
 
 # Sistema / Ambiente
@@ -6,6 +6,8 @@ arquivos/
 .env
 .env.*
 .wrangler/
+sites/*/.wrangler/
 _site/
+sites/*/_site/
 supabase/.temp/
 *.log
